@@ -58,6 +58,38 @@ rm -rf package/clone_custom_packages/helloworld/mosdns
 rm -rf feeds/packages/net/mosdns
 
 echo "==============================="
+echo "修复TTyd"
+echo "==============================="
+PATCH_DIR="feeds/packages/utils/ttyd/patches"
+PATCH_FILE="${PATCH_DIR}/999-ttyd-libwebsockets-5.1-fix.patch"
+MAKEFILE_PATH="feeds/packages/utils/ttyd/Makefile"
+
+if [ -d "feeds/packages/utils/ttyd" ]; then
+  if [ ! -f "$PATCH_FILE" ]; then
+    mkdir -p "$PATCH_DIR"
+    cat <<'EOF' > "$PATCH_FILE"
+--- a/src/server.c
++++ b/src/server.c
+@@ -610,7 +610,7 @@ int main(int argc, char **argv) {
+     uv_signal_start(&signals[i], signal_cb, sig_nums[i]);
+   }
+ 
+-  lws_service(context, 0);
++  uv_run(server->loop, UV_RUN_DEFAULT);
+ 
+   for (int i = 0; i < sig_count; i++) {
+     uv_signal_stop(&signals[i]);
+EOF
+  fi
+
+  # 如需同步将 PKG_RELEASE:=1 改为 PKG_RELEASE:=2，可保留下面这行；否则删掉即可
+  if [ -f "$MAKEFILE_PATH" ]; then
+    sed -i 's/^PKG_RELEASE:=1$/PKG_RELEASE:=2/' "$MAKEFILE_PATH"
+  fi
+fi
+
+
+echo "==============================="
 echo "添加插件"
 echo "==============================="
 
