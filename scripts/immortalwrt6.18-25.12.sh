@@ -61,8 +61,8 @@ rm -rf feeds/packages/net/mosdns
 echo "==============================="
 echo "修复fix-packages.sh"
 echo "==============================="
-SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
-FIX_SCRIPT="$SCRIPT_DIR/fix-packages.sh"
+REPO_DIR="$(cd "$(dirname "$0")/.." && pwd)"
+FIX_SCRIPT="$REPO_DIR/fixes/fix-packages.sh"
 if [ -s "$FIX_SCRIPT" ] && grep -qE '^[[:space:]]*[^#[:space:]]' "$FIX_SCRIPT"; then
   bash "$FIX_SCRIPT"
 fi

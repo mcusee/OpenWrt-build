@@ -20,7 +20,7 @@ jobs:
       matrix:
         include:
           - kernel: '6.18'
-            script: 'immortalwrt6.18-25.12.sh'
+            script: 'scripts/immortalwrt6.18-25.12.sh'
 
     steps:
       # 拉取你自己的仓库（包含 build-diy*.sh）
