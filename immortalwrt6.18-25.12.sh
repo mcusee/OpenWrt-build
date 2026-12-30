@@ -59,9 +59,13 @@ rm -rf feeds/packages/net/mosdns
 
 
 echo "==============================="
-echo "添加插件"
+echo "修复fix-packages.sh"
 echo "==============================="
-
+SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
+FIX_SCRIPT="$SCRIPT_DIR/fix-packages.sh"
+if [ -s "$FIX_SCRIPT" ] && grep -qE '^[[:space:]]*[^#[:space:]]' "$FIX_SCRIPT"; then
+  bash "$FIX_SCRIPT"
+fi
 
 echo "========================================"
 echo "修改本地文件"
