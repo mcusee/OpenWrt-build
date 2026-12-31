@@ -42,9 +42,10 @@
 | 平台+设备名称 | 工作流状态 | 编译脚本 | 编译说明 | 固件下载 |
 | :-------------: | :-------------: | :-------------: | :-------------: | :-------------: |
 | ~~OpenWrt X86_64 (Kernel 5.10)~~ | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.10.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.10.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-5.10-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy5.10.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-5.10%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-510) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
-| **OpenWrt X86_64 (Kernel 5.15)** | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.15.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.15.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-5.15-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy5.15.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-5.15%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-515) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
-| **OpenWrt X86_64 (Kernel 6.6)** | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.6.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.6.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-6.6-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy6.6.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-6.6%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-66) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
+| ~~OpenWrt X86_64 (Kernel 5.15)~~ | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.15.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-5.15.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-5.15-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy5.15.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-5.15%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-515) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
+| ~~OpenWrt X86_64 (Kernel 6.6)~~ | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.6.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.6.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-6.6-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy6.6.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-6.6%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-66) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
 | **OpenWrt X86_64 (Kernel 6.12)** | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.12.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.12.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-6.12-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/build-diy6.12.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-6.12%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-612) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
+| **OpenWrt X86_64 (Kernel 6.18)** | [![Build Status](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.18.yml/badge.svg)](https://github.com/mcusee/OpenWrt-build/actions/workflows/build-6.18.yml) | [![](https://img.shields.io/badge/%E7%BC%96%E8%AF%91-6.18-orange.svg?logo=gnubash&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/immortalwrt6.18-25.12.sh) | [![](https://img.shields.io/badge/%E8%AF%B4%E6%98%8E-6.18%E5%86%85%E6%A0%B8-blue.svg?logo=readthedocs&logoColor=white)](https://github.com/mcusee/OpenWrt-build/blob/main/README.md#kernel-618) | [![](https://img.shields.io/badge/Releases-%E4%B8%8B%E8%BD%BD-blueviolet.svg?logo=github&logoColor=white)](https://github.com/mcusee/OpenWrt-build/releases) |
 </div>
 📊 项目统计
 <p align="center">
@@ -66,7 +67,7 @@
 首先 **Fork** 本仓库到你的账号下。
 
 ### 2. 配置固件
-将你的配置文件命名为 `.config` 并放置在仓库根目录下。（记得修改build-diy.sh脚本里的配置文件.config地址）
+将你的配置文件命名为 `.config` 并放置在仓库根目录下Backup对应目录。（记得修改build-diy.sh脚本里的配置文件.config地址）
 
 ### 3. 触发编译
 1. 点击页面顶部的 **Actions** 选项卡。
@@ -78,11 +79,17 @@
 
 ---
 
+Markdown
 ## 📂 目录结构
 
 ```text
 .
-├── .github/workflows/       # GitHub Actions 自动化脚本
-├── .config                  # 自行在build-diy.sh脚本里修改自己的 https://raw.githubusercontent.com/mcusee/studio/main/.config
-├── build-diy.sh             # 核心编译配置文件 (需自行添加)
-└── README.md                # 本文档
+├── .github/workflows/ # GitHub Actions 自动化工作流脚本
+├── Backup/            # 使用中的配置文件目录
+├── config/            # 固件配置文件目录
+├── fixes/             # 修复脚本或补丁目录
+├── icons/             # 图标资源目录
+├── patches/           # 内核/源码补丁目录
+├── scripts/           # 编译与自定义脚本目录
+└── README.md          # 本文档
+```
