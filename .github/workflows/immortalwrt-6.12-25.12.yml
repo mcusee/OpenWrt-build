@@ -51,17 +51,26 @@ jobs:
       # 克隆 ImmortalWrt
       - name: Clone ImmortalWrt
         run: |
-          git clone --depth 1 -b openwrt-25.12 https://github.com/immortalwrt/immortalwrt.git immortalwrt
+          git clone --depth 1 https://github.com/immortalwrt/immortalwrt.git immortalwrt
 
-      # 缓存 dl（推荐保留，体积小、价值高）
       - name: Cache dl
         uses: actions/cache@v5
         with:
           path: immortalwrt/dl
-          key: ${{ runner.os }}-immortalwrt-dl-${{ matrix.kernel }}
+          key: ${{ runner.os }}-immortalwrt-dl-${{ matrix.kernel }}-${{ github.run_id }}
           restore-keys: |
+            ${{ runner.os }}-immortalwrt-dl-${{ matrix.kernel }}-
             ${{ runner.os }}-immortalwrt-dl-
 
+      # 恢复 CCache 编译缓存
+      - name: Cache CCache
+        uses: actions/cache@v5
+        with:
+          path: immortalwrt/.ccache
+          key: ${{ runner.os }}-immortalwrt-ccache-k${{ matrix.kernel }}-${{ github.run_id }}
+          restore-keys: |
+            ${{ runner.os }}-immortalwrt-ccache-k${{ matrix.kernel }}-
+              
       # 执行对应的 DIY 脚本
       - name: Run DIY Script
         run: |
@@ -69,6 +78,13 @@ jobs:
           chmod +x "${{ github.workspace }}/${{ matrix.script }}"
           cd immortalwrt
           "${{ github.workspace }}/${{ matrix.script }}" "${{ matrix.kernel }}"
+
+      - name: CCache Statistics
+        if: always()
+        env:
+          CCACHE_DIR: ${{ github.workspace }}/immortalwrt/.ccache
+        run: |
+          ccache -s || true
 
       # 获取日期 + 内核版本
       - name: Get Build Info
