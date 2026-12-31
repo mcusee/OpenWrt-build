@@ -41,6 +41,11 @@ fix_hash \
   "1ef001604bbca1bad7455df179c470239c944392fe44c3f172baf7981938606e" \
   "272d2cb43e29ba1a8b8a506e849f72063e9bcf703b09fe6d44f05d9bbce22b00"
 
+# 2. shadowsocks-rust 1.24.0: vendor tarball PKG_HASH 不匹配
+fix_hash \
+  "feeds/packages/net/shadowsocks-rust/Makefile" \
+  "27ab5b2afac5dbd037e08767efada6ca38a6a64e72ce05358f7ca7fe9e4ca895" \
+  "542396b6facd6af130920fe792a57df2c6d8be08e5eadcf5e87806ee4d6c30f9"
 # 以后有其他包要修哈希，照下面格式往下加就行：
 # fix_hash \
 #   "feeds/packages/路径/Makefile" \
