@@ -109,39 +109,53 @@ echo "同步配置文件make defconfig"
 echo "============================================="
 make defconfig
 
+
 echo "============================================="
-echo "开始下载源码...开始下载源码...开始下载源码..."
+echo "开始下载源码..."
 echo "============================================="
-# 临时关闭自动退出（只针对下载阶段）
-set +e
+
 success=0
 
 for i in {1..5}; do
     echo "第 $i 次尝试下载..."
-    
-    make download -j8
-    
-    if [ $? -eq 0 ]; then
-        echo "下载成功"
-        success=1
-        break
+
+    if [ "$i" -eq 1 ]; then
+        echo "首次使用多线程下载 -j8"
+
+        if make download -j8; then
+            echo "多线程下载成功"
+            success=1
+            break
+        fi
+    else
+        echo "切换单线程下载 -j1"
+
+        if make download -j1; then
+            echo "单线程下载成功"
+            success=1
+            break
+        fi
     fi
 
-    echo "下载失败，清理损坏文件..."
-    find ./dl -type f -size -1024c -delete
-    
-    echo "5 秒后重试..."
-    sleep 5
+    echo "本次下载失败，保留已下载文件..."
+
+    if [ "$i" -lt 5 ]; then
+        echo "5 秒后重试..."
+        sleep 5
+    fi
 done
 
-# 恢复严格模式
-set -e
-
-# 如果 5 次都失败
-if [ $success -ne 1 ]; then
-    echo "下载多次失败，终止编译"
+if [ "$success" -ne 1 ]; then
+    echo "============================================="
+    echo "下载失败 5 次，终止编译！"
+    echo "============================================="
     exit 1
 fi
+
+echo "============================================="
+echo "下载成功，开始编译..."
+echo "============================================="
+
 
 echo "============================================="
 echo "下载完成，开始编译..."
