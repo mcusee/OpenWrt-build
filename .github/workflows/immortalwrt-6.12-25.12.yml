@@ -51,7 +51,7 @@ jobs:
       # 克隆 ImmortalWrt
       - name: Clone ImmortalWrt
         run: |
-          git clone --depth 1 https://github.com/immortalwrt/immortalwrt.git immortalwrt
+          git clone --depth 1 -b openwrt-25.12 https://github.com/immortalwrt/immortalwrt.git immortalwrt
 
       - name: Cache dl
         uses: actions/cache@v5
